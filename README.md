@@ -1,47 +1,21 @@
-# Hello, I'm Gaurvi Vishnoi
-
+<!-- Hero -->
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=USC+CS-AI+Graduate+Student;ML+Engineer+%40+Autodesk;GenAI+%7C+LLMs+%7C+Multi-Agent+Systems;Vision-Language+Models+Enthusiast)](https://git.io/typing-svg)
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=gaurvi-vishnoi&color=6C63FF&style=for-the-badge)
-  
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=240&section=header&text=Gaurvi%20Vishnoi&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLM%20Evaluation&descSize=19&descAlignY=58" width="100%" alt="Gaurvi Vishnoi" />
 </div>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A5A0FF&center=true&vCenter=true&width=700&lines=Machine+Learning+Engineer+%40+Autodesk;Building+Agentic+AI+Systems;LLM+Evaluation+%7C+Inference+Optimization;Writer+of+Model+Citizen" alt="Typing animation" />
+</p>
 
-## At a Glance
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gaurvi-vishnoi&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="about-card.svg" width="90%" alt="whoami: Gaurvi Vishnoi, Machine Learning Engineer at Autodesk" />
+</p>
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Role-ML_Engineer-6C63FF?style=flat-square" /><br/>
-<b>Autodesk</b><br/>
-<sub>Agentic AI systems</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Education-MS_CS-990000?style=flat-square" /><br/>
-<b>USC</b><br/>
-<sub>Class of 2026</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Based_in-Bay_Area-0D1117?style=flat-square" /><br/>
-<b>California</b><br/>
-<sub>Open to ML Engineer roles</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Writes-Model_Citizen-0077B5?style=flat-square" /><br/>
-<b>Weekly AI Newsletter</b><br/>
-<sub>On LinkedIn</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Currently @ Autodesk
 
@@ -70,7 +44,7 @@ I build an **agentic system that works as a sales development representative**, 
 
 **Why it matters:** industries like architecture, engineering, construction, and manufacturing run on complex products and customer relationships. Well-designed AI agents help teams scale their communication while keeping answers reliable and leaving sensitive decisions to people.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## What I'm Looking For
 
@@ -94,7 +68,7 @@ I'm looking for **Machine Learning Engineer** roles at **Google** and **NVIDIA**
 
 Let's talk: [gaurvi.i.vishnoi@gmail.com](mailto:gaurvi.i.vishnoi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gaurvi-vishnoi/)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## About Me
 
@@ -104,7 +78,7 @@ I’m particularly interested in efficient model serving, retrieval-augmented sy
 
 Always learning exploring new advances in foundation models, distributed systems, and MLOps to stay at the edge of what’s possible in applied AI.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Professional Experience
 
@@ -141,7 +115,7 @@ Always learning exploring new advances in foundation models, distributed systems
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Research & Publications
 
@@ -170,7 +144,7 @@ Always learning exploring new advances in foundation models, distributed systems
 - Built trajectory-based memory, skill-driven planning for iterative, context-aware analysis
 - Leveraging LLM orchestration, semantic retrieval, and hybrid execution SQL/Python for scalable analytics
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Technical Expertise
 
@@ -245,7 +219,7 @@ DevOps & Tools:
   Version Control: [Git, DVC]
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Achievements & Recognition
 
@@ -256,7 +230,7 @@ DevOps & Tools:
 | **Merit Scholarship** | Performance-based scholarship by CSE Dept, SRM | 2021 |
 | **Dean's List** | Consistent academic excellence (GPA > 9.7/10) | 2020-2024 |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Featured Projects
 
@@ -281,7 +255,7 @@ DevOps & Tools:
 - **Highlights**: Advocate-skeptic-judge debate validation, dynamic skill generation
 - **Impact**: 60% reduction in data analysis time, 40% improvement in insight quality
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Writing & Community
 
@@ -322,7 +296,7 @@ An open-source guide to the latest research on:
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Latest Blog Posts & Articles
 
@@ -334,7 +308,7 @@ An open-source guide to the latest research on:
 - [How Sakana AI's Evolutionary Algorithm Builds Powerful AI Models](https://medium.com/@gaurvi.i.vishnoi/how-sakana-ais-new-evolutionary-algorithm-builds-powerful-ai-models-without-expensive-retraining-7bc7f2545a5c)
 <!-- BLOG-POST-LIST:END -->
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Current Learning Goals
 
@@ -363,7 +337,7 @@ graph LR
 - **Agent Frameworks**: Deep dive into AutoGen, LangGraph for complex workflows
 - **MLOps at Scale**: Production deployment with Ray Serve, Kubernetes Orchestration
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Open to Collaborate On
 
@@ -372,7 +346,7 @@ graph LR
 - **Industry Projects**: Generative AI Applications, MLOps Infrastructure
 - **Mentorship**: Machine Learning Internships, Research Opportunities, Career Guidance
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Beyond the Code
 
@@ -390,7 +364,15 @@ graph LR
 - Personal finance: built my own React finance tracker for income, expenses, and loans
 - Writing: turning new AI research into clear, practical explanations
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
+
+## A Thought on AI
+
+<p align="center">
+  <img src="ai-quote.svg" width="90%" alt="There's nothing artificial about AI. It's inspired by people, it's created by people, and most importantly, it impacts people. - Fei-Fei Li" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
 ## Let's Connect!
 
@@ -403,16 +385,10 @@ graph LR
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
-<div align="center">
-  
-  ### Philosophy
-  
-  **"Research sharpens ideas. Design shapes the experience. Code turns vision into reality."**
-  
-  ---
-  
-  From [gaurvi-vishnoi](https://github.com/gaurvi-vishnoi) | Last updated: December 2026
-  
-</div>
+<p align="center">
+  <i>"Research sharpens ideas. Design shapes the experience. Code turns vision into reality."</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=120&section=footer" width="100%" alt="footer" />
