@@ -348,6 +348,18 @@ graph LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
 
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gaurvi-vishnoi/gaurvi-vishnoi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gaurvi-vishnoi/gaurvi-vishnoi/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/gaurvi-vishnoi/gaurvi-vishnoi/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:B06AB3,100:FF6B6B&height=3" width="100%" alt="divider" />
+
 ## Beyond the Code
 
 <div align="center">
